@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Jinsu Kim — Artificial Intelligence undergraduate at Chungnam National University and researcher at CNU InfoLab.">
+    <title>Jinsu Kim</title>
+    <link rel="alternate" hreflang="ko" href="ko/">
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="shell">
+      <header class="sidebar">
+        <a class="monogram" href="#intro" aria-label="Jinsu Kim, back to introduction">JK</a>
+        <nav class="section-nav" aria-label="On this page">
+          <a href="#work">Projects</a>
+          <a href="#papers">Publications</a>
+          <a href="#profile">Education &amp; awards</a>
+        </nav>
+        <div class="tools">
+          <a class="language" href="ko/" hreflang="ko" lang="ko" aria-label="한국어로 보기">한국어</a>
+          <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden><span aria-hidden="true">◐</span></button>
+        </div>
+      </header>
+
+      <main id="main" tabindex="-1">
+        <section class="intro" id="intro" aria-labelledby="name">
+          <p class="eyebrow">CNU InfoLab <span aria-hidden="true">/</span> Daejeon, South Korea</p>
+          <h1 id="name">Jinsu Kim <span class="name-alt" lang="ko">김진수</span></h1>
+          <p class="statement">I study how AI systems retrieve, connect, and use information.</p>
+          <p class="bio">I’m an undergraduate in artificial intelligence at Chungnam National University and a researcher at <a href="https://cnu-infolab.github.io/">CNU InfoLab</a>, advised by Prof. Jongik Kim. My research spans multi-hop reasoning in Graph RAG, spatiotemporal forecasting with retrieved history, and the memory efficiency of neural models.</p>
+          <ul class="links contact" aria-label="Contact">
+            <li><a href="mailto:jake.sw.engineer@gmail.com">Email</a></li>
+            <li><a href="https://github.com/dev-jake-kim">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/jake-sw-engineer/">LinkedIn</a></li>
+          </ul>
+        </section>
+
+        <section class="block" id="work" aria-labelledby="work-title">
+          <h2 class="section-title" id="work-title">Selected projects</h2>
+          <ul class="work-grid">
+            <li class="work-featured">
+              <p class="eyebrow">Graph RAG · Multi-hop reasoning</p>
+              <h3>Connecting retrieved facts in Graphiti</h3>
+              <p>I measured how often Graphiti retrieved disconnected facts and tested adding facts that bridged those gaps. On MuSiQue’s four-hop questions, accuracy was 47% with bridging facts versus 42% with similarly relevant non-bridging facts. The difference was not statistically significant.</p>
+              <ul class="links"><li><a href="https://github.com/dev-jake-kim/graphDB">Experiments on GitHub</a></li></ul>
+            </li>
+            <li>
+              <p class="eyebrow">Retrieval-augmented forecasting</p>
+              <h3>Lambda-F · Traffic demand forecasting</h3>
+              <p>Lambda-F retrieves historical demand patterns similar to current conditions instead of looking back at fixed intervals. It combines them with short-term features and was evaluated on Ulsan taxi demand data.</p>
+              <ul class="links"><li><a href="#paper-lambda">Publication</a></li><li><a href="https://github.com/dev-jake-kim/Lambda-F">Code</a></li></ul>
+            </li>
+            <li>
+              <p class="eyebrow">Campus QA · Multi-stage inference</p>
+              <h3>Chungbot · Campus chatbot</h3>
+              <p>Built a chatbot for CNU students that retrieves campus references, selects and runs tools, and uses the evidence to answer questions about schedules, notices, dining, and shuttle routes.</p>
+              <ul class="links"><li><a href="https://github.com/dev-jake-kim/NLPInference">Chungbot on GitHub</a></li></ul>
+            </li>
+            <li>
+              <p class="eyebrow">Spring Cloud · Dense Passage Retrieval</p>
+              <h3>Byeol23 · Bookstore search and recommendations</h3>
+              <p>Co-developed a Spring Cloud microservice bookstore and built DPR-based book search and recommendations. My storefront work also covered reviews, loyalty points, and image storage.</p>
+              <ul class="links"><li><a href="https://github.com/nhnacademy-be11-Byeol23">Byeol23 team repositories</a></li></ul>
+            </li>
+            <li>
+              <p class="eyebrow">Diffusion models · Compositional generation</p>
+              <h3>COLA · Controlling attribute leakage</h3>
+              <p>Investigated when to apply region-specific guidance during denoising so attributes like color or texture stay with the intended object in text-to-image generation.</p>
+              <ul class="links"><li><a href="#paper-cola">Publication</a></li></ul>
+            </li>
+          </ul>
+        </section>
+
+        <section class="block" id="papers" aria-labelledby="papers-title">
+          <h2 class="section-title" id="papers-title">Publications</h2>
+          <ul class="papers">
+            <li id="paper-cola">
+              <p class="eyebrow">ICCE-Asia 2026</p>
+              <div>
+                <h3>Regional Concept Guidance for Controlling Object Leakage of Attribute (COLA) in Compositional Text-to-Image Diffusion Models</h3>
+                <p class="meta">Subeen Lee, Dahwa Lee, <strong>Jinsu Kim</strong>, and Sangmook Kim</p>
+                <ul class="links"><li><a href="https://icce-asia2026.org/2026/download/ICCE_Asia_2026_Program_Book_20261110.pdf#page=51">Official conference program (PDF)</a></li></ul>
+              </div>
+            </li>
+            <li id="paper-lambda">
+              <p class="eyebrow">KCC 2026</p>
+              <div>
+                <h3>Lambda-F: Long-term Augmented Memory-Based Traffic Demand Forecasting Model via Similarity Retrieval</h3>
+                <p class="meta"><strong>Jinsu Kim</strong> and Jongik Kim</p>
+                <ul class="links"><li><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929944">Paper on DBpia</a></li><li><a href="https://github.com/dev-jake-kim/Lambda-F">Code</a></li></ul>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="block" id="profile" aria-labelledby="profile-title">
+          <h2 class="section-title" id="profile-title">Education &amp; awards</h2>
+          <div class="profile-grid">
+            <section aria-labelledby="experience-title">
+              <h3 id="experience-title">Education &amp; experience</h3>
+              <ul class="profile-list">
+                <li><strong>B.S. in Artificial Intelligence</strong><p>Chungnam National University</p><p class="meta"><time datetime="2022-03">Mar 2022</time> – <time datetime="2028-02">Feb 2028</time> (expected)</p></li>
+                <li><strong>CNU InfoLab · Undergraduate Researcher</strong><p class="meta">Advisor: Prof. Jongik Kim · <time datetime="2025">2025</time> – Present</p></li>
+                <li><strong><a href="https://rrc-uiuc.notion.site/get-gen-ai-summer26">Generative AI Summer Camp</a></strong><p class="meta">University of Illinois Urbana-Champaign · <time datetime="2026">2026</time></p></li>
+                <li><strong>Military Service</strong><p class="meta">Republic of Korea · <time datetime="2023">2023</time>–<time datetime="2024">2024</time></p></li>
+              </ul>
+            </section>
+            <section aria-labelledby="awards-title">
+              <h3 id="awards-title">Honors &amp; awards</h3>
+              <ul class="profile-list">
+                <li><strong>Grand Prize and Popularity Award</strong><p>AI/SW-Centered University Digital Competition</p><p class="meta">Deputy Prime Minister’s Award · AI track, team lead · <time datetime="2026">2026</time></p></li>
+                <li><strong>Encouragement Award · <a href="#paper-lambda">Lambda-F</a></strong><p class="meta">Korea Computer Congress (KIISE) · <time datetime="2026">2026</time></p></li>
+                <li><strong>Silver Prize · SW-IT Contest</strong><p class="meta">Algorithmic problem solving · COSS Center Director’s Award · <time datetime="2025">2025</time></p></li>
+              </ul>
+            </section>
+          </div>
+        </section>
+
+        <footer class="site-footer"><span>© 2026 Jinsu Kim</span><a href="#intro">Back to top ↑</a></footer>
+      </main>
+    </div>
+  </body>
+</html>

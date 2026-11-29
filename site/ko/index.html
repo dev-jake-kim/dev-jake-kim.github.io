@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="김진수 — 충남대학교 인공지능학과 학부생, CNU InfoLab 학부연구생.">
+  <title>김진수</title>
+  <link rel="alternate" hreflang="en" href="../">
+  <script src="../theme.js"></script>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <div class="shell">
+    <header class="sidebar">
+      <a class="monogram" href="#intro" aria-label="김진수 소개로 이동">JK</a>
+      <nav class="section-nav" aria-label="페이지 목차">
+        <a href="#work">프로젝트</a>
+        <a href="#papers">논문</a>
+        <a href="#profile">이력 및 수상</a>
+      </nav>
+      <div class="tools">
+        <a class="language" href="../" hreflang="en" lang="en" aria-label="View in English">EN</a>
+        <button class="theme-toggle" type="button" aria-label="다크 모드" aria-pressed="false" hidden><span aria-hidden="true">◐</span></button>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="intro" id="intro" aria-labelledby="name">
+        <p class="eyebrow">CNU InfoLab <span aria-hidden="true">/</span> 대전</p>
+        <h1 id="name">김진수 <span class="name-alt" lang="en">Jinsu Kim</span></h1>
+        <p class="statement">AI가 정보를 찾고, 연결하고, 활용하는 방법을 연구합니다.</p>
+        <p class="bio">충남대학교 인공지능학과에서 공부하며 <a href="https://cnu-infolab.github.io/">CNU InfoLab</a>에서 김종익 교수님의 지도로 연구하고 있습니다. Graph RAG의 다단계 추론, 유사한 과거 패턴을 활용한 시공간 예측, 그리고 신경망 모델의 메모리 효율에 관심이 있습니다.</p>
+        <ul class="links contact" aria-label="연락처">
+          <li><a href="mailto:jake.sw.engineer@gmail.com">이메일</a></li>
+          <li><a href="https://github.com/dev-jake-kim">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/jake-sw-engineer/">LinkedIn</a></li>
+        </ul>
+      </section>
+
+      <section class="block" id="work" aria-labelledby="work-title">
+        <h2 class="section-title" id="work-title">주요 프로젝트</h2>
+        <ul class="work-grid">
+          <li class="work-featured">
+            <p class="eyebrow">Graph RAG · 다단계 추론</p>
+            <h3>Graphiti 탐색에서 단절된 근거 연결</h3>
+            <p>Graphiti가 검색한 사실이 서로 얼마나 자주 단절되는지 측정하고, 흩어진 사실을 이어주는 근거를 추가하는 방법을 실험했습니다. MuSiQue 4-hop 질의에서 연결형 근거는 정확도 47%, 관련도가 비슷한 비연결형 근거는 42%를 기록했으나, 차이는 통계적으로 유의하지 않았습니다.</p>
+            <ul class="links"><li><a href="https://github.com/dev-jake-kim/graphDB">Graphiti 실험 저장소</a></li></ul>
+          </li>
+          <li>
+            <p class="eyebrow">검색 기반 예측</p>
+            <h3>Lambda-F · 교통 수요 예측</h3>
+            <p>고정 주기의 과거 데이터 대신 현재 수요와 유사한 과거 패턴을 검색해 단기 특징과 결합하는 예측 모델입니다. 울산 택시 수요 데이터로 평가했습니다.</p>
+            <ul class="links"><li><a href="#paper-lambda">논문 정보</a></li><li><a href="https://github.com/dev-jake-kim/Lambda-F">소스 코드</a></li></ul>
+          </li>
+          <li>
+            <p class="eyebrow">교내 질의응답 · 다단계 추론</p>
+            <h3>충봇 · 교내 챗봇</h3>
+            <p>충남대 재학생을 위한 챗봇을 개발했습니다. 교내 자료 검색, 도구 선택 및 실행, 근거 기반 답변 생성을 분리해 학사일정, 공지, 식단, 셔틀버스 질문에 답합니다.</p>
+            <ul class="links"><li><a href="https://github.com/dev-jake-kim/NLPInference">충봇 저장소</a></li></ul>
+          </li>
+          <li>
+            <p class="eyebrow">Spring Cloud · Dense Passage Retrieval</p>
+            <h3>별이삼샵 · 도서 판매·검색·추천</h3>
+            <p>Spring Cloud 기반 도서 쇼핑몰을 팀으로 개발하고, DPR 기반 도서 검색 및 추천 시스템을 구현했습니다. 쇼핑몰에서는 리뷰, 포인트, 이미지 관리 기능도 맡았습니다.</p>
+            <ul class="links"><li><a href="https://github.com/nhnacademy-be11-Byeol23">별이삼샵 팀 저장소</a></li></ul>
+          </li>
+          <li>
+            <p class="eyebrow">확산 모델 · 조합적 이미지 생성</p>
+            <h3>COLA · 객체 간 속성 누출 제어</h3>
+            <p>텍스트로 여러 객체를 생성할 때 색상이나 질감이 다른 객체에 섞이는 문제를 줄이기 위해, 디노이징 중 영역별 가이던스를 적용하는 시점을 연구했습니다.</p>
+            <ul class="links"><li><a href="#paper-cola">논문 정보</a></li></ul>
+          </li>
+        </ul>
+      </section>
+
+      <section class="block" id="papers" aria-labelledby="papers-title">
+        <h2 class="section-title" id="papers-title">논문</h2>
+        <ul class="papers">
+          <li id="paper-cola">
+            <p class="eyebrow">ICCE-Asia 2026</p>
+            <div>
+              <h3 lang="en">Regional Concept Guidance for Controlling Object Leakage of Attribute (COLA) in Compositional Text-to-Image Diffusion Models</h3>
+              <p class="meta" lang="en">Subeen Lee, Dahwa Lee, <strong>Jinsu Kim</strong>, and Sangmook Kim</p>
+              <ul class="links"><li><a href="https://icce-asia2026.org/2026/download/ICCE_Asia_2026_Program_Book_20261110.pdf#page=51">학회 공식 프로그램 (PDF)</a></li></ul>
+            </div>
+          </li>
+          <li id="paper-lambda">
+            <p class="eyebrow">KCC 2026</p>
+            <div>
+              <h3>Lambda-F: 유사도 검색을 통한 장기 기억 강화 기반 교통 수요 예측 모델</h3>
+              <p class="meta"><strong>김진수</strong>, 김종익</p>
+              <ul class="links"><li><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929944">DBpia 논문</a></li><li><a href="https://github.com/dev-jake-kim/Lambda-F">소스 코드</a></li></ul>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="block" id="profile" aria-labelledby="profile-title">
+        <h2 class="section-title" id="profile-title">이력 및 수상</h2>
+        <div class="profile-grid">
+          <section aria-labelledby="experience-title">
+            <h3 id="experience-title">학력 및 활동</h3>
+            <ul class="profile-list">
+              <li><strong>인공지능학과 학사과정</strong><p>충남대학교</p><p class="meta"><time datetime="2022-03">2022.03</time> – <time datetime="2028-02">2028.02</time> (졸업 예정)</p></li>
+              <li><strong>CNU InfoLab 학부연구생</strong><p class="meta">지도 교수: 김종익 교수 · <time datetime="2025">2025</time> – 현재</p></li>
+              <li><strong><a href="https://rrc-uiuc.notion.site/get-gen-ai-summer26">생성형 AI 여름 캠프</a></strong><p class="meta">일리노이대학교 어바나-샴페인 (UIUC) · <time datetime="2026">2026</time></p></li>
+              <li><strong>군 복무</strong><p class="meta">대한민국 · <time datetime="2023">2023</time>–<time datetime="2024">2024</time></p></li>
+            </ul>
+          </section>
+          <section aria-labelledby="awards-title">
+            <h3 id="awards-title">수상</h3>
+            <ul class="profile-list">
+              <li><strong>대상 및 인기상</strong><p>AI·SW중심대학 디지털 경진대회</p><p class="meta">부총리상 · AI 부문 팀장 · <time datetime="2026">2026</time></p></li>
+              <li><strong>장려상 · <a href="#paper-lambda">Lambda-F</a></strong><p class="meta">한국컴퓨터종합학술대회 (KCC) · <time datetime="2026">2026</time></p></li>
+              <li><strong>은상 · SW-IT 경진대회</strong><p class="meta">알고리즘 부문 · COSS 센터장상 · <time datetime="2025">2025</time></p></li>
+            </ul>
+          </section>
+        </div>
+      </section>
+
+      <footer class="site-footer"><span>© 2026 김진수</span><a href="#intro">맨 위로 ↑</a></footer>
+    </main>
+  </div>
+</body>
+</html>

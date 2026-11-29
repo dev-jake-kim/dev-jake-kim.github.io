@@ -1,16 +1,15 @@
-# React + Vite
+# Jinsu Kim · Research Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A single-page research portfolio in [English](site/index.html) and [Korean](site/ko/index.html). Each page includes a project grid, publications, and education and awards. Project cards link to the corresponding publication on the same page.
 
-Currently, two official plugins are available:
+## Local preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1 --directory site
+```
 
-## React Compiler
+Open <http://127.0.0.1:8000/> or <http://127.0.0.1:8000/ko/>. No dependencies or build step.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Deployment
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Set the GitHub Pages source to **GitHub Actions**. A push to `main` publishes `site/` directly. Keep section IDs and publication details in sync across the two pages.
