@@ -34,5 +34,14 @@
         // Keep the selection for this page.
       }
     });
+
+    const reveal = new IntersectionObserver((entries, observer) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.add('in');
+        observer.unobserve(entry.target);
+      }
+    });
+    document.querySelectorAll('.reveal').forEach(section => reveal.observe(section));
   });
 })();

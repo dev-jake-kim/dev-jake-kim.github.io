@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · Jinsu Kim</title>
+  <link rel="alternate" hreflang="ko" href="ko/projects.html">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="./"><span class="accent">Jinsu</span> Kim</a>
+      <nav class="menu" aria-label="Main navigation">
+        <a href="./">About</a>
+        <a href="cv.html">CV</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="publications.html">Publications</a>
+        <a class="lang-toggle" href="ko/projects.html" hreflang="ko" aria-label="한국어로 보기"><span data-lang="ko">KO</span><span data-lang="en">EN</span></a>
+        <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden></button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap inner-page" id="main" tabindex="-1">
+    <h1>Projects</h1>
+    <ul class="projects reveal">
+      <li class="project">
+        <div class="project-head"><h2><span class="tag">Research</span>Connecting retrieved facts in Graphiti</h2></div>
+        <p class="project-meta">Graph RAG · Multi-hop reasoning</p>
+        <p class="project-description">I measured how often Graphiti returns disconnected facts and tested adding facts that bridge those gaps. On MuSiQue four-hop questions, accuracy was 47% with bridging facts versus 42% with similarly relevant non-bridging facts. The difference was not statistically significant.</p>
+        <div class="project-foot">
+          <ul class="stack"><li>Graphiti</li><li>Neo4j</li><li>MuSiQue</li></ul>
+          <div class="links"><a href="https://github.com/dev-jake-kim/graphDB">GitHub</a></div>
+        </div>
+      </li>
+      <li class="project">
+        <div class="project-head"><h2><span class="tag">Research</span>Lambda-F: Traffic demand forecasting</h2><span class="date">2026</span></div>
+        <p class="project-meta">Korea Computer Congress · Encouragement Award</p>
+        <p class="project-description">Instead of looking back at fixed intervals, Lambda-F retrieves historical demand patterns similar to current conditions and combines them with short-term features. It was evaluated on Ulsan taxi demand data.</p>
+        <div class="project-foot">
+          <ul class="stack"><li>PyTorch</li><li>Similarity retrieval</li><li>Spatiotemporal forecasting</li></ul>
+          <div class="links"><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929944">DBpia</a><a href="https://github.com/dev-jake-kim/Lambda-F">GitHub</a></div>
+        </div>
+      </li>
+      <li class="project">
+        <div class="project-head"><h2><span class="tag">Software</span>Chungbot: Campus chatbot</h2></div>
+        <p class="project-meta">Chungnam National University · Multi-stage reasoning</p>
+        <p class="project-description">Built a chatbot for CNU students that retrieves campus references, selects and runs tools, and uses the evidence to answer questions about academic schedules, notices, dining, and shuttle routes.</p>
+        <div class="project-foot">
+          <ul class="stack"><li>Python</li><li>FastAPI</li><li>ChromaDB</li></ul>
+          <div class="links"><a href="https://github.com/dev-jake-kim/NLPInference">GitHub</a></div>
+        </div>
+      </li>
+      <li class="project">
+        <div class="project-head"><h2><span class="tag">Software</span>Byeol23: Bookstore search and recommendations</h2><span class="date">2025.10 – 2025.12</span></div>
+        <p class="project-meta">Spring Cloud microservice bookstore</p>
+        <p class="project-description">Co-developed an online bookstore and built book search and recommendations using Dense Passage Retrieval (DPR). My storefront work also covered reviews, loyalty points, and image storage.</p>
+        <div class="project-foot">
+          <ul class="stack"><li>Java</li><li>Spring Cloud</li><li>DPR</li></ul>
+          <div class="links"><a href="https://github.com/nhnacademy-be11-Byeol23">GitHub</a></div>
+        </div>
+      </li>
+      <li class="project">
+        <div class="project-head"><h2><span class="tag">Research</span>COLA: Controlling attribute leakage</h2><span class="date">2026</span></div>
+        <p class="project-meta">ICCE-Asia 2026</p>
+        <p class="project-description">Investigated when to apply region-specific guidance during denoising so attributes like color or texture stay with the intended object in text-to-image generation.</p>
+        <div class="project-foot">
+          <ul class="stack"><li>Diffusion models</li><li>Regional guidance</li></ul>
+          <div class="links"><a href="publications.html#paper-cola">Publication</a></div>
+        </div>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="site-footer"><div class="wrap">© 2026 Jinsu Kim</div></footer>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Jinsu Kim · Research Portfolio
 
-A single-page research portfolio in [English](site/index.html) and [Korean](site/ko/index.html). Each page includes a project grid, publications, and education and awards. Project cards link to the corresponding publication on the same page.
+A bilingual research portfolio with separate About, CV, Projects, and Publications pages. English pages are in `site/`; the corresponding Korean pages are in `site/ko/`. The layout follows [the reference portfolio](https://hyundoria.github.io/).
 
 ## Local preview
 
@@ -12,4 +12,4 @@ Open <http://127.0.0.1:8000/> or <http://127.0.0.1:8000/ko/>. No dependencies or
 
 ## Deployment
 
-Set the GitHub Pages source to **GitHub Actions**. A push to `main` publishes `site/` directly. Keep section IDs and publication details in sync across the two pages.
+Set the GitHub Pages source to **GitHub Actions**. A push to `main` publishes `site/` directly. When editing a page, keep its Korean or English counterpart and its publication links in sync.

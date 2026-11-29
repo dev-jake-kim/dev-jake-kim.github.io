@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>프로젝트 · 김진수</title>
+  <link rel="alternate" hreflang="en" href="../projects.html">
+  <script src="../theme.js"></script>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="./"><span class="accent">김진수</span></a>
+      <nav class="menu" aria-label="주 메뉴">
+        <a href="./">소개</a>
+        <a href="cv.html">이력</a>
+        <a href="projects.html" aria-current="page">프로젝트</a>
+        <a href="publications.html">논문</a>
+        <a class="lang-toggle" href="../projects.html" hreflang="en" aria-label="영어로 보기"><span data-lang="ko">KO</span><span data-lang="en">EN</span></a>
+        <button class="theme-toggle" type="button" aria-label="다크 모드" aria-pressed="false" hidden></button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap inner-page" id="main" tabindex="-1">
+    <h1>프로젝트</h1>
+    <ul class="projects reveal">
+      <li class="project">
+        <div class="project-head"><h2><span class="tag">연구</span>Graphiti 탐색에서 단절된 근거 연결</h2></div>
+        <p class="project-meta">Graph RAG · 다단계 추론</p>
+        <p class="project-description">Graphiti에서 검색한 사실이 얼마나 자주 단절되는지 측정하고, 이를 이어주는 근거를 추가하는 방법을 실험했습니다. MuSiQue 4-hop 질의에서 연결형 근거는 정확도 47%, 관련도가 비슷한 비연결형 근거는 42%를 기록했으나 차이는 통계적으로 유의하지 않았습니다.</p>
+        <div class="project-foot">
+          <ul class="stack"><li>Graphiti</li><li>Neo4j</li><li>MuSiQue</li></ul>
+          <div class="links"><a href="https://github.com/dev-jake-kim/graphDB">GitHub</a></div>
+        </div>
+      </li>
+      <li class="project">
+        <div class="project-head"><h2><span class="tag">연구</span>Lambda-F: 검색 기반 교통 수요 예측</h2><span class="date">2026</span></div>
+        <p class="project-meta">한국컴퓨터종합학술대회 (KCC) · 장려상</p>
+        <p class="project-description">고정 주기의 과거 데이터 대신 현재 수요와 유사한 과거 패턴을 검색해 단기 특징과 결합하는 예측 모델입니다. 울산 택시 수요 데이터로 평가했습니다.</p>
+        <div class="project-foot">
+          <ul class="stack"><li>PyTorch</li><li>유사도 검색</li><li>시공간 예측</li></ul>
+          <div class="links"><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929944">DBpia</a><a href="https://github.com/dev-jake-kim/Lambda-F">GitHub</a></div>
+        </div>
+      </li>
+      <li class="project">
+        <div class="project-head"><h2><span class="tag">개발</span>충봇: 다중 단계 교내 챗봇</h2></div>
+        <p class="project-meta">충남대학교 · 다단계 추론</p>
+        <p class="project-description">충남대 재학생을 위한 챗봇을 개발했습니다. 교내 자료 검색, 도구 선택 및 실행, 근거 기반 답변 생성을 분리해 학사일정, 공지, 식단, 셔틀버스 질문에 답합니다.</p>
+        <div class="project-foot">
+          <ul class="stack"><li>Python</li><li>FastAPI</li><li>ChromaDB</li></ul>
+          <div class="links"><a href="https://github.com/dev-jake-kim/NLPInference">GitHub</a></div>
+        </div>
+      </li>
+      <li class="project">
+        <div class="project-head"><h2><span class="tag">개발</span>별이삼샵: 도서 판매·검색·추천</h2><span class="date">2025.10 – 2025.12</span></div>
+        <p class="project-meta">Spring Cloud 기반 마이크로서비스 도서 쇼핑몰</p>
+        <p class="project-description">도서 쇼핑몰을 팀으로 개발하고 Dense Passage Retrieval(DPR) 기반 도서 검색과 추천 시스템을 구현했습니다. 쇼핑몰에서는 리뷰, 포인트, 이미지 관리 기능도 맡았습니다.</p>
+        <div class="project-foot">
+          <ul class="stack"><li>Java</li><li>Spring Cloud</li><li>DPR</li></ul>
+          <div class="links"><a href="https://github.com/nhnacademy-be11-Byeol23">GitHub</a></div>
+        </div>
+      </li>
+      <li class="project">
+        <div class="project-head"><h2><span class="tag">연구</span>COLA: 확산 모델의 객체 간 속성 누출 제어</h2><span class="date">2026</span></div>
+        <p class="project-meta">ICCE-Asia 2026</p>
+        <p class="project-description">텍스트로 여러 객체를 생성할 때 색상이나 질감이 다른 객체에 섞이는 문제를 줄이기 위해, 디노이징 중 영역별 가이던스를 적용하는 시점을 연구했습니다.</p>
+        <div class="project-foot">
+          <ul class="stack"><li>확산 모델</li><li>영역별 가이던스</li></ul>
+          <div class="links"><a href="publications.html#paper-cola">논문 정보</a></div>
+        </div>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="site-footer"><div class="wrap">© 2026 김진수</div></footer>
+</body>
+</html>
